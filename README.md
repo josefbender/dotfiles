@@ -10,9 +10,9 @@
 First, make backups!
 
 ```zsh
-cp ~/.vimrc ~/.vimrc.backup \
-cp ~/.zshrc ~/.zshrc.backup \
-cp ~/.tigrc ~/.tigrc.backup
+mv ~/.vimrc ~/.vimrc.backup 
+mv ~/.zshrc ~/.zshrc.backup 
+mv ~/.tigrc ~/.tigrc.backup
 ```
 
 Clone the repository in your home folder
@@ -23,10 +23,18 @@ git clone https://github.com/youssefbenlemlih/dotfiles.git
 
 Create symbolic links to the configs
 ```zsh
-ln -s ~/dotfiles/.vimrc ~/.vimrc \
-ln -s ~/dotfiles/.zshrc ~/.zshrc \
+ln -s ~/dotfiles/.vimrc ~/.vimrc
+ln -s ~/dotfiles/.zshrc ~/.zshrc
 ln -s ~/dotfiles/.tigrc ~/.tigrc
 ```
+
+
+````
+git clone https://github.com/zsh-users/zsh-autosuggestions ${ZSH_CUSTOM:-~/.oh-my-zsh/custom}/plugins/zsh-autosuggestions
+git clone https://github.com/bobthecow/git-flow-completion ~/.oh-my-zsh/custom/plugins/git-flow-completion
+
+
+`
 
 ### Iterm2 Theme
 
@@ -35,8 +43,7 @@ To install the iterm theme (gruvbox):
 - Launch iTerm 2
 - Type `⌘`+`i`
 - Navigate to Colors tab
-- Click on Load Presets
-- Click on Import
+- Click on `Color Presets... > Import..`
 - Select the `*.itermcolors` files 
 - Click on Load Presets and select the color scheme
 

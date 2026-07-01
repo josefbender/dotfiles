@@ -102,9 +102,11 @@ set signcolumn=yes "always show signcolumns
 set smarttab
 set t_Co=256
 set t_ut=
-set tabstop=4
+set tabstop=2     " Number of spaces per tab
 set updatetime=300
 set wildmenu
 set wildmode=longest,list:longest,full "completion
 set wrap
 syntax on
+set expandtab     " Convert tabs to spaces
+set softtabstop=2 " Number of spaces a tab counts for while editing
